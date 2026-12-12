@@ -1,0 +1,15 @@
+name = "solan-lumari-sale-synth-v2"
+main = "src/index.ts"
+compatibility_date = "2026-12-11"
+
+# Bind Workflow
+[[workflows]]
+name = "SYNTHESIS_WORKFLOW"
+binding = "SYNTHESIS_WORKFLOW"
+class_name = "SynthesisWorkflow"
+
+# Secrets: wrangler secret put STRIPE_SECRET_KEY
+# Optional: KV for telemetry
+# [[kv_namespaces]]
+# binding = "TELEMETRY"
+# id = "your-kv-id"
